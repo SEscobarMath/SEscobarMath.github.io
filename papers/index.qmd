@@ -1,5 +1,22 @@
 ---
 title: "Papers"
+toc: false
 ---
 
-Coming soon.
+## Preprints
+
+### On the Metastability of the Mean-Field Interchange Model for Local Dimension ≥ 3
+
+Sergio Escobar, Lin Lin, Michael Ragone, Kevin D Stubbs
+
+*Preprint, 2026*
+
+[PDF](files/interchange_model_Heisenberg_all_to_all.pdf){.btn .btn-outline-primary .btn-sm} · [arXiv](https://arxiv.org/abs/2610.01987){.btn .btn-outline-primary .btn-sm}
+
+### Title of second paper
+
+Sergio Escobar, Coauthor Name
+
+*Preprint, 2026*
+
+[PDF](files/paper-2.pdf)

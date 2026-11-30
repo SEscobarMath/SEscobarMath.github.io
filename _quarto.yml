@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - "papers/files/*.pdf"
+    - "notes/files/*.pdf"
 
 website:
   title: "Sergio Escobar"

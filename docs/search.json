@@ -11,7 +11,21 @@
     "href": "notes.html",
     "title": "Notes",
     "section": "",
-    "text": "Coming soon."
+    "text": "Here are some mathematical notes I have written for my own studies and research."
+  },
+  {
+    "objectID": "notes.html#quantum-information",
+    "href": "notes.html#quantum-information",
+    "title": "Notes",
+    "section": "Quantum Information",
+    "text": "Quantum Information\n\nSchur–Weyl Duality\nAn introduction to Schur–Weyl duality and its applications in quantum information theory.\nPDF"
+  },
+  {
+    "objectID": "notes.html#probability",
+    "href": "notes.html#probability",
+    "title": "Notes",
+    "section": "Probability",
+    "text": "Probability\n\nMarkov Chains and Mixing Times\nNotes on finite Markov chains, spectral gaps, and convergence to equilibrium.\nPDF"
   },
   {
     "objectID": "cv.html",
@@ -60,6 +74,13 @@
     "href": "papers/index.html",
     "title": "Papers",
     "section": "",
-    "text": "Coming soon."
+    "text": "Sergio Escobar, Lin Lin, Michael Ragone, Kevin D Stubbs\nPreprint, 2026\nPDF · arXiv\n\n\n\nSergio Escobar, Coauthor Name\nPreprint, 2026\nPDF"
+  },
+  {
+    "objectID": "papers/index.html#preprints",
+    "href": "papers/index.html#preprints",
+    "title": "Papers",
+    "section": "",
+    "text": "Sergio Escobar, Lin Lin, Michael Ragone, Kevin D Stubbs\nPreprint, 2026\nPDF · arXiv\n\n\n\nSergio Escobar, Coauthor Name\nPreprint, 2026\nPDF"
   }
 ]

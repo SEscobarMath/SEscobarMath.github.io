@@ -1,5 +1,25 @@
 ---
 title: "Notes"
+toc: true
 ---
 
-Coming soon.
+Here are some mathematical notes I have written
+for my own studies and research.
+
+## Quantum Information
+
+### Schur--Weyl Duality
+
+An introduction to Schur--Weyl duality and its
+applications in quantum information theory.
+
+[PDF](notes/files/schur-weyl-duality.pdf)
+
+## Probability
+
+### Markov Chains and Mixing Times
+
+Notes on finite Markov chains, spectral gaps,
+and convergence to equilibrium.
+
+[PDF](notes/files/mixing-times.pdf)
