@@ -14,7 +14,7 @@ toc: false
 **Mathematics PhD Student**  
 University of California, Berkeley
 
-Quantum Information · Mathematical Physics · Probability · Combinatorics
+Quantum Information · Mathematical Physics 
 
 :::
 
@@ -30,7 +30,9 @@ Quantum Information · Mathematical Physics · Probability · Combinatorics
 
 ## About
 
-I am a mathematics PhD student at UC Berkeley. My interests include quantum information theory, mathematical physics, Markov chains, representation theory, and combinatorics.
+I am a mathematics PhD student at UC Berkeley advised by Lin Lin.
+My research interests include quantum information theory, mathematical physics, and representation theory.
+Recently I have become interested in near-term quantum devices. In particular, quantum alorithm codesign for the NISQ era.
 
 ## Research interests
 
@@ -38,7 +40,7 @@ I am a mathematics PhD student at UC Berkeley. My interests include quantum info
 - Quantum dynamics and Davies generators
 - Symmetry and Schur--Weyl duality
 - Representation theory in quantum many-body systems
-- Combinatorics and probabilistic methods
+- NISQ-era quantum algorithms
 
 ## Selected papers and notes
 
