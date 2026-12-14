@@ -1,10 +1,38 @@
 [
   {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
     "section": "",
     "text": "Coming soon."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "Mathematics PhD Student\nUniversity of California, Berkeley\nQuantum Information · Mathematical Physics"
+  },
+  {
+    "objectID": "index.html#about",
+    "href": "index.html#about",
+    "title": "Home",
+    "section": "About",
+    "text": "About\nI am a mathematics PhD student at UC Berkeley advised by Lin Lin. My research interests include quantum information theory, mathematical physics, and representation theory. Recently I have become interested in near-term quantum devices. In particular, quantum alorithm codesign for the NISQ era."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Home",
+    "section": "Research interests",
+    "text": "Research interests\n\nMixing times and Markov chains\nQuantum dynamics and Davies generators\nSymmetry and Schur–Weyl duality\nRepresentation theory in quantum many-body systems\nNISQ-era quantum algorithms"
+  },
+  {
+    "objectID": "index.html#selected-papers-and-notes",
+    "href": "index.html#selected-papers-and-notes",
+    "title": "Home",
+    "section": "Selected papers and notes",
+    "text": "Selected papers and notes\nSee the Papers and Notes pages."
   },
   {
     "objectID": "notes.html",
@@ -28,11 +56,25 @@
     "text": "Probability\n\nMarkov Chains and Mixing Times\nNotes on finite Markov chains, spectral gaps, and convergence to equilibrium.\nPDF"
   },
   {
-    "objectID": "cv.html",
-    "href": "cv.html",
-    "title": "CV",
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
     "section": "",
     "text": "Coming soon."
+  },
+  {
+    "objectID": "papers/index.html",
+    "href": "papers/index.html",
+    "title": "Papers",
+    "section": "",
+    "text": "Sergio Escobar, Lin Lin, Michael Ragone, Kevin D Stubbs\nQIP 2027\narXiv\n\n\n\nSergio Escobar, Austin Pechan\nQIP 2026\narXiv"
+  },
+  {
+    "objectID": "papers/index.html#quantum-information-processing-qip",
+    "href": "papers/index.html#quantum-information-processing-qip",
+    "title": "Papers",
+    "section": "",
+    "text": "Sergio Escobar, Lin Lin, Michael Ragone, Kevin D Stubbs\nQIP 2027\narXiv\n\n\n\nSergio Escobar, Austin Pechan\nQIP 2026\narXiv"
   },
   {
     "objectID": "blog/index.html",
@@ -40,47 +82,5 @@
     "title": "Blog",
     "section": "",
     "text": "Coming soon."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Home",
-    "section": "",
-    "text": "Mathematics PhD Student\nUniversity of California, Berkeley\nQuantum Information · Mathematical Physics · Probability · Combinatorics"
-  },
-  {
-    "objectID": "index.html#about",
-    "href": "index.html#about",
-    "title": "Home",
-    "section": "About",
-    "text": "About\nI am a mathematics PhD student at UC Berkeley. My interests include quantum information theory, mathematical physics, Markov chains, representation theory, and combinatorics."
-  },
-  {
-    "objectID": "index.html#research-interests",
-    "href": "index.html#research-interests",
-    "title": "Home",
-    "section": "Research interests",
-    "text": "Research interests\n\nMixing times and Markov chains\nQuantum dynamics and Davies generators\nSymmetry and Schur–Weyl duality\nRepresentation theory in quantum many-body systems\nCombinatorics and probabilistic methods"
-  },
-  {
-    "objectID": "index.html#selected-papers-and-notes",
-    "href": "index.html#selected-papers-and-notes",
-    "title": "Home",
-    "section": "Selected papers and notes",
-    "text": "Selected papers and notes\nSee the Papers and Notes pages."
-  },
-  {
-    "objectID": "papers/index.html",
-    "href": "papers/index.html",
-    "title": "Papers",
-    "section": "",
-    "text": "Sergio Escobar, Lin Lin, Michael Ragone, Kevin D Stubbs\nPreprint, 2026\nPDF · arXiv\n\n\n\nSergio Escobar, Coauthor Name\nPreprint, 2026\nPDF"
-  },
-  {
-    "objectID": "papers/index.html#preprints",
-    "href": "papers/index.html#preprints",
-    "title": "Papers",
-    "section": "",
-    "text": "Sergio Escobar, Lin Lin, Michael Ragone, Kevin D Stubbs\nPreprint, 2026\nPDF · arXiv\n\n\n\nSergio Escobar, Coauthor Name\nPreprint, 2026\nPDF"
   }
 ]
