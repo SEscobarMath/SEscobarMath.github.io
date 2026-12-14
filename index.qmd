@@ -32,7 +32,7 @@ Quantum Information · Mathematical Physics
 
 I am a mathematics PhD student at UC Berkeley advised by [Lin Lin](https://lin.caltech.edu/). I was fortunate to have been awarded the [NSF Graduate Research Fellowship](https://www.nsf.gov/funding/initiatives/grfp)
 My research interests include quantum information theory, mathematical physics, and representation theory.
-Recently I have become interested in near-term quantum devices. In particular, quantum alorithm codesign for the NISQ era.
+Recently I have become interested in near-term quantum devices. In particular, quantum algorithm codesign for the NISQ era.
 
 ## Research interests
 
